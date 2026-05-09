@@ -1,0 +1,15 @@
+DepotID,DepotName,Address,PostalCode,Region,City,Latitude,Longitude,DwellTimeInHour
+2510,Canlubang,"Zuellig Pharma Corporation Canlubang Warehouse, 63GH+5R3, Cabuyao, Laguna, Philippines",4025,,Cabuyao,14.2268060600995,121.078721444451,0.0
+2513,Cebu,"F.E. Zuellig Avenue, Mandaue City, Cebu, Philippines",6014,VIS,Mandaue,10.3159584600369,123.933450191248,0.0
+2515,Davao,"Pentavium Whse. No. 14, Davao-Agusan Highway Brgy. Panacan, Bunawan District, Davao City",8000,MIN,Davao,7.1554490964347,125.659096061012,0.0
+2522,Taguig,"Zuellig Pharma Corporation Taguig DC 1, 1632 A.B Cruz, Taguig, Metro Manila, Philippines",1630,GMA,Taguig,14.5440065750203,121.084957449375,0.0
+2524,ZPC Sta Rosa,"Mdi project, 835W+VW9, Santa Rosa, Laguna, Philippines",4026,LUZ,Santa Rosa,14.309532385263,121.09739842881,0.0
+2525,Cebu 2,"Tingub Mandaue City, B.Suico, Mandaue City, Cebu, Philippines",6014,VIS,Mandaue,10.3512738728758,123.93026955274,0.0
+2526,Taguig 3,"Zuellig Pharma Corporation Taguig DC 3, 890 1602 H.R, Capistrano St, Pasig, Metro Manila, Philippines",1602,GMA,Pasig,14.5465820476458,121.083412497096,0.0
+25P1,NG,"54 Don Jose, Don Antonio Heights, Quezon City, Metro Manila, Philippines",1127,GMA,Quezon,14.6842300942648,121.077366094601,0.0
+25P2,SG,"Km14. West Service Road Quantum Foods Compound Brgy. Merville, Paranaque City 1709",1709,GMA,Paranaque,14.4928519648752,121.033420785337,0.0
+25P3,CL,"South Bingo, Jose Abad Santos Avenue, San Fernando, Pampanga, Philippines",2000,LUZ,San Fernando,15.0338822437446,120.679118918065,0.0
+25P4,SL,"Maharlika Highway, Purok 1, Brgy. San Nicolas, San Pablo City, Laguna 4000",4000,LUZ,San Pablo,14.0641876024778,121.296777992738,0.0
+25P5,PN,"Quintin Compound, Brgy. Nancayasan, Urdaneta, Pangasinan 2428",2428,,Urdaneta,15.959702777729,120.575633444279,0.0
+25P6,CY,"Cabatwan Road, san Fermin, Cauayan City, Isabela 3305",3305,LUZ,Cauayan,16.9543823106445,121.759982100325,0.0
+25P7,BC,"San VIcente, Canaman, Camarines Sur, Philippines Zone 5",4402,,Canaman,13.64564768578,123.186740939251,0.0

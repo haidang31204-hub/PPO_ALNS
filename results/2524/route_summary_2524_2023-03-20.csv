@@ -1,0 +1,2 @@
+﻿RouteID,VehicleID,VehicleType,Num_Stops,Total_Distance_KM,Total_Duration_Min,Total_Load_KGM,Total_Load_CBM,Capacity_KGM,Capacity_CBM,Util_KGM_%,Util_CBM_%,Fixed_Cost,Variable_Cost,Penalty_Cost,Total_Trip_Cost,Cost_Per_KG,Simple_Route_Sequence
+R_2023-03-20_0,0,AUV,2,97.14,315,2,0.008,1000,4.579,0.2,0.2,10,971.4099999999999,0,981.4099999999999,490.7,Depot -> 70019482 -> 70130674 -> Depot
